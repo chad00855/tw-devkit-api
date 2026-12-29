@@ -1,0 +1,139 @@
+{
+  "year": 2025,
+  "source": "114年中華民國政府行政機關辦公日曆表(1141020更新)",
+  "entries": [
+    {
+      "date": "2025-01-01",
+      "weekday": "三",
+      "isHoliday": true,
+      "name": "開國紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-01-27",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "小年夜",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-01-28",
+      "weekday": "二",
+      "isHoliday": true,
+      "name": "農曆除夕",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-01-29",
+      "weekday": "三",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-01-30",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-01-31",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-02-08",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "補行上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2025-02-28",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "和平紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-04-03",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-04-04",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "兒童節及民族掃墓節",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-05-30",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-05-31",
+      "weekday": "六",
+      "isHoliday": true,
+      "name": "端午節",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-09-28",
+      "weekday": "日",
+      "isHoliday": true,
+      "name": "孔子誕辰紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-09-29",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-10-06",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "中秋節",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-10-10",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "國慶日",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-10-24",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-10-25",
+      "weekday": "六",
+      "isHoliday": true,
+      "name": "臺灣光復暨金門古寧頭大捷紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2025-12-25",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "行憲紀念日",
+      "type": "holiday"
+    }
+  ]
+}

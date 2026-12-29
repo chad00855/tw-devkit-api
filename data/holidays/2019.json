@@ -1,0 +1,125 @@
+{
+  "year": 2019,
+  "source": "108年中華民國政府行政機關辦公日曆表",
+  "entries": [
+    {
+      "date": "2019-01-01",
+      "weekday": "二",
+      "isHoliday": true,
+      "name": "開國紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-01-19",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "調整上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2019-02-04",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "農曆除夕",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-02-05",
+      "weekday": "二",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-02-06",
+      "weekday": "三",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-02-07",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-02-08",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "調整放假",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-02-23",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "調整上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2019-02-28",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "和平紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-03-01",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "調整放假",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-04-04",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "兒童節",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-04-05",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "民族掃墓節",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-06-07",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "端午節",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-09-13",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "中秋節",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-10-05",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "調整上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2019-10-10",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "國慶日",
+      "type": "holiday"
+    },
+    {
+      "date": "2019-10-11",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "調整放假",
+      "type": "holiday"
+    }
+  ]
+}

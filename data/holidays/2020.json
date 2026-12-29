@@ -1,0 +1,153 @@
+{
+  "year": 2020,
+  "source": "109年中華民國政府行政機關辦公日曆表",
+  "entries": [
+    {
+      "date": "2020-01-01",
+      "weekday": "三",
+      "isHoliday": true,
+      "name": "開國紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-01-23",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "調整放假",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-01-24",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "農曆除夕",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-01-25",
+      "weekday": "六",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-01-26",
+      "weekday": "日",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-01-27",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-01-28",
+      "weekday": "二",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-01-29",
+      "weekday": "三",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-02-15",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "調整上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2020-02-28",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "和平紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-04-02",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-04-03",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "放假",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-04-04",
+      "weekday": "六",
+      "isHoliday": true,
+      "name": "兒童節及民族掃墓節",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-06-20",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "調整上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2020-06-25",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "端午節",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-06-26",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "調整放假",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-09-26",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "調整上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2020-10-01",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "中秋節",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-10-02",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "調整放假",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-10-09",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2020-10-10",
+      "weekday": "六",
+      "isHoliday": true,
+      "name": "國慶日",
+      "type": "holiday"
+    }
+  ]
+}

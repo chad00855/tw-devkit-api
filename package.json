@@ -1,0 +1,36 @@
+{
+  "name": "tw-devkit-api",
+  "version": "0.1.0",
+  "description": "Taiwan Developer Toolkit API",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "start": "tsx src/server.ts",
+    "dev": "tsx watch src/server.ts",
+    "update-holidays": "tsx scripts/update-holidays.ts",
+    "build-docs": "tsx scripts/build-docs.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chad00855/tw-devkit-api.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/chad00855/tw-devkit-api/issues"
+  },
+  "homepage": "https://github.com/chad00855/tw-devkit-api#readme",
+  "license": "MIT",
+  "dependencies": {
+    "@hono/node-server": "^2.2.0",
+    "hono": "^5.0.6",
+    "opencc-js": "^1.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

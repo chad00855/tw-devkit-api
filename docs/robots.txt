@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chad00855.github.io/tw-devkit-api/sitemap.xml

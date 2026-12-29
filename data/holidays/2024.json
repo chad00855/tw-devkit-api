@@ -1,0 +1,111 @@
+{
+  "year": 2024,
+  "source": "113年中華民國政府行政機關辦公日曆表",
+  "entries": [
+    {
+      "date": "2024-01-01",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "開國紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-02-08",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "小年夜",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-02-09",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "農曆除夕",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-02-10",
+      "weekday": "六",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-02-11",
+      "weekday": "日",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-02-12",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-02-13",
+      "weekday": "二",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-02-14",
+      "weekday": "三",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-02-17",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "補行上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2024-02-28",
+      "weekday": "三",
+      "isHoliday": true,
+      "name": "和平紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-04-04",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "兒童節及民族掃墓節",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-04-05",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-06-10",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "端午節",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-09-17",
+      "weekday": "二",
+      "isHoliday": true,
+      "name": "中秋節",
+      "type": "holiday"
+    },
+    {
+      "date": "2024-10-10",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "國慶日",
+      "type": "holiday"
+    }
+  ]
+}

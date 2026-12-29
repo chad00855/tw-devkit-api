@@ -1,0 +1,35 @@
+name: Update holiday data
+
+# 每月 1 日自動抓取人事行政總處最新辦公日曆；有變動才提交（測試通過才會提交）。
+on:
+  schedule:
+    - cron: '17 2 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run update-holidays
+      - run: npm run build-docs
+      - run: npm run typecheck && npm test
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "tw-devkit-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add -A
+            git commit -m "chore(data): update government calendar $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "No changes."
+          fi

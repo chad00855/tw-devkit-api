@@ -1,0 +1,160 @@
+{
+  "year": 2026,
+  "source": "115年中華民國政府行政機關辦公日曆表",
+  "entries": [
+    {
+      "date": "2026-01-01",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "開國紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-02-15",
+      "weekday": "日",
+      "isHoliday": true,
+      "name": "小年夜",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-02-16",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "農曆除夕",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-02-17",
+      "weekday": "二",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-02-18",
+      "weekday": "三",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-02-19",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-02-20",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-02-27",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-02-28",
+      "weekday": "六",
+      "isHoliday": true,
+      "name": "和平紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-04-03",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-04-04",
+      "weekday": "六",
+      "isHoliday": true,
+      "name": "兒童節",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-04-05",
+      "weekday": "日",
+      "isHoliday": true,
+      "name": "清明節",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-04-06",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-05-01",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "勞動節",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-06-19",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "端午節",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-09-25",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "中秋節",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-09-28",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "孔子誕辰紀念日/教師節",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-10-09",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-10-10",
+      "weekday": "六",
+      "isHoliday": true,
+      "name": "國慶日",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-10-25",
+      "weekday": "日",
+      "isHoliday": true,
+      "name": "臺灣光復暨金門古寧頭大捷紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-10-26",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "行憲紀念日",
+      "type": "holiday"
+    }
+  ]
+}

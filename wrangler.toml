@@ -1,0 +1,6 @@
+name = "tw-devkit-api"
+main = "src/worker.ts"
+compatibility_date = "2026-12-01"
+
+# 密鑰用以下指令設定（不要寫進這個檔案）：
+#   npx wrangler secret put RAPIDAPI_PROXY_SECRET

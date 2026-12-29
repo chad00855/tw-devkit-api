@@ -1,0 +1,188 @@
+{
+  "year": 2023,
+  "source": "112年中華民國政府行政機關辦公日曆表",
+  "entries": [
+    {
+      "date": "2023-01-01",
+      "weekday": "日",
+      "isHoliday": true,
+      "name": "開國紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-01-02",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-01-07",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "補行上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2023-01-20",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "小年夜",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-01-21",
+      "weekday": "六",
+      "isHoliday": true,
+      "name": "農曆除夕",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-01-22",
+      "weekday": "日",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-01-23",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-01-24",
+      "weekday": "二",
+      "isHoliday": true,
+      "name": "春節",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-01-25",
+      "weekday": "三",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-01-26",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "補假",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-01-27",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "調整放假",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-02-04",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "補行上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2023-02-18",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "補行上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2023-02-27",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "調整放假",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-02-28",
+      "weekday": "二",
+      "isHoliday": true,
+      "name": "和平紀念日",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-03-25",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "補行上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2023-04-03",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "調整放假",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-04-04",
+      "weekday": "二",
+      "isHoliday": true,
+      "name": "兒童節",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-04-05",
+      "weekday": "三",
+      "isHoliday": true,
+      "name": "民族掃墓節",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-06-17",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "補行上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2023-06-22",
+      "weekday": "四",
+      "isHoliday": true,
+      "name": "端午節",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-06-23",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "調整放假",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-09-23",
+      "weekday": "六",
+      "isHoliday": false,
+      "name": "補行上班",
+      "type": "makeup_workday"
+    },
+    {
+      "date": "2023-09-29",
+      "weekday": "五",
+      "isHoliday": true,
+      "name": "中秋節",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-10-09",
+      "weekday": "一",
+      "isHoliday": true,
+      "name": "調整放假",
+      "type": "holiday"
+    },
+    {
+      "date": "2023-10-10",
+      "weekday": "二",
+      "isHoliday": true,
+      "name": "國慶日",
+      "type": "holiday"
+    }
+  ]
+}

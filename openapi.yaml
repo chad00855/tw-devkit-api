@@ -1,0 +1,227 @@
+openapi: 3.0.3
+info:
+  title: Taiwan Developer Toolkit API
+  version: 0.1.0
+  description: |
+    Taiwan-specific utilities that global APIs get wrong:
+
+    - **Official government calendar** (2017–2027) including make-up workdays (補班) and bridge holidays (補假),
+      sourced from the Directorate-General of Personnel Administration (DGPA) open data.
+    - **Business-day math** that respects the Taiwan calendar.
+    - **Business Administration Number (統一編號 / UBN)** validation, including the 2023 ÷5 rule.
+    - **National ID / Resident Certificate** checksum validation (old and new formats).
+    - **Simplified → Traditional Chinese** conversion with Taiwan phrasing (软件 → 軟體).
+
+    台灣開發者工具包：國定假日與補班日、工作天計算、統一編號與身分證驗證、簡轉繁（台灣用語）。
+  contact:
+    url: https://github.com/chad00855/tw-devkit-api
+  license:
+    name: MIT
+servers:
+  - url: https://tw-devkit-api.p.rapidapi.com
+tags:
+  - name: Calendar
+  - name: Validation
+  - name: Conversion
+paths:
+  /v1/holidays:
+    get:
+      tags: [Calendar]
+      summary: List Taiwan holidays, bridge holidays and make-up workdays for a year
+      operationId: listHolidays
+      parameters:
+        - name: year
+          in: query
+          schema: { type: integer, example: 2027 }
+          description: Gregorian year (defaults to current year).
+        - name: type
+          in: query
+          schema: { type: string, enum: [holiday, makeup_workday, observance] }
+        - name: include_weekend
+          in: query
+          schema: { type: boolean, default: true }
+          description: Set to false to only return holidays that fall on weekdays.
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/HolidayList' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+  /v1/day:
+    get:
+      tags: [Calendar]
+      summary: Check whether a date is a business day in Taiwan
+      operationId: getDay
+      parameters:
+        - name: date
+          in: query
+          required: true
+          schema: { type: string, format: date, example: '2025-02-08' }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/DayInfo' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+  /v1/business-days:
+    get:
+      tags: [Calendar]
+      summary: Count business days between two dates (inclusive)
+      operationId: countBusinessDays
+      parameters:
+        - { name: from, in: query, required: true, schema: { type: string, format: date, example: '2027-02-01' } }
+        - { name: to, in: query, required: true, schema: { type: string, format: date, example: '2027-02-28' } }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  from: { type: string, format: date }
+                  to: { type: string, format: date }
+                  calendarDays: { type: integer, example: 28 }
+                  businessDays: { type: integer, example: 15 }
+                  holidays: { type: array, items: { $ref: '#/components/schemas/DayInfo' } }
+        '400': { $ref: '#/components/responses/BadRequest' }
+  /v1/business-days/add:
+    get:
+      tags: [Calendar]
+      summary: Add (or subtract) N business days to a date
+      operationId: addBusinessDays
+      parameters:
+        - { name: date, in: query, required: true, schema: { type: string, format: date, example: '2027-02-03' } }
+        - name: n
+          in: query
+          required: true
+          schema: { type: integer, example: 1, minimum: -2000, maximum: 2000 }
+          description: Positive moves forward, negative backward. 0 rolls forward to the next business day if needed.
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  date: { type: string, format: date }
+                  n: { type: integer }
+                  result: { type: string, format: date, example: '2027-02-11' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+  /v1/validate/tax-id:
+    get:
+      tags: [Validation]
+      summary: Validate a Taiwan Business Administration Number (統一編號)
+      operationId: validateTaxId
+      parameters:
+        - { name: id, in: query, required: true, schema: { type: string, example: '22099131' } }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  input: { type: string }
+                  valid: { type: boolean, description: Valid under the current (2023+) ÷5 rule. }
+                  validLegacy: { type: boolean, description: Also valid under the old ÷10 rule. }
+                  reason: { type: string, enum: [must_be_8_digits, checksum_mismatch] }
+        '400': { $ref: '#/components/responses/BadRequest' }
+  /v1/validate/national-id:
+    get:
+      tags: [Validation]
+      summary: Validate a Taiwan National ID or Resident Certificate number
+      description: Format and checksum only. Inputs are never logged or stored.
+      operationId: validateNationalId
+      parameters:
+        - { name: id, in: query, required: true, schema: { type: string, example: 'A123456789' } }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  input: { type: string }
+                  valid: { type: boolean }
+                  type: { type: string, enum: [national_id, resident_certificate_new, resident_certificate_old] }
+                  gender: { type: string, enum: [male, female] }
+                  region: { type: string, example: 臺北市 }
+                  reason: { type: string, enum: [invalid_format, invalid_second_character, checksum_mismatch] }
+        '400': { $ref: '#/components/responses/BadRequest' }
+  /v1/convert:
+    post:
+      tags: [Conversion]
+      summary: Convert Simplified Chinese to Traditional Chinese (Taiwan phrasing by default)
+      operationId: convertText
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [text]
+              properties:
+                text: { type: string, maxLength: 20000, example: 软件开发需要鼠标和内存 }
+                to:
+                  type: string
+                  enum: [twp, tw, hk]
+                  default: twp
+                  description: twp = Taiwan characters + phrases, tw = characters only, hk = Hong Kong characters
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  to: { type: string }
+                  result: { type: string, example: 軟體開發需要滑鼠和記憶體 }
+        '400': { $ref: '#/components/responses/BadRequest' }
+components:
+  schemas:
+    DayInfo:
+      type: object
+      properties:
+        date: { type: string, format: date }
+        weekday: { type: string, example: 五 }
+        isBusinessDay: { type: boolean }
+        isHoliday: { type: boolean }
+        name: { type: string, nullable: true, example: 農曆除夕 }
+        type: { type: string, enum: [holiday, makeup_workday, observance, weekday, weekend] }
+    HolidayList:
+      type: object
+      properties:
+        year: { type: integer }
+        source: { type: string }
+        count: { type: integer }
+        entries:
+          type: array
+          items:
+            type: object
+            properties:
+              date: { type: string, format: date }
+              weekday: { type: string }
+              isHoliday: { type: boolean }
+              name: { type: string, nullable: true }
+              type: { type: string, enum: [holiday, makeup_workday, observance] }
+    Error:
+      type: object
+      properties:
+        error:
+          type: object
+          properties:
+            code: { type: string }
+            message: { type: string }
+  responses:
+    BadRequest:
+      description: Invalid input
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
